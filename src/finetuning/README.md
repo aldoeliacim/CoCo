@@ -2,9 +2,8 @@
 
 A research framework for domain adaptation of YOLO object detection models to comic panel segmentation. This pipeline implements human-in-the-loop methodology for training data curation and provides comprehensive evaluation tools for comic-specific object detection tasks.
 
-**Academic Context**: EGC thesis research component for comic panel detection optimization
+**Academic Context**: Comic panel detection optimization
 **Principal Investigator**: Aldo Eliacim Alvarez Lemus
-**Advisor**: Dr. Gerardo Eugenio Sierra Martínez
 **Research Focus**: Domain adaptation of object detection models for comic analysis
 **Last Updated**: August 2025
 

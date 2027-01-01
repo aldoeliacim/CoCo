@@ -2,9 +2,8 @@
 
 This directory contains the deep learning models utilized by the CoCo comic analysis research framework. All models are automatically managed through the centralized model acquisition system.
 
-**Academic Context**: Models utilized for EGC thesis research on computational comic character analysis
+**Academic Context**: Models utilized for computational comic character analysis
 **Principal Investigator**: Aldo Eliacim Alvarez Lemus
-**Advisor**: Dr. Gerardo Eugenio Sierra Martínez
 **Last Updated**: August 2025
 
 ## Model Architecture Overview
