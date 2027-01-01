@@ -2,9 +2,8 @@
 
 An academic research framework for automated comic book character identification and analysis, with specialized focus on Fantomas corpus computational studies. This pipeline integrates multi-modal deep learning architectures through VisionThink (Qwen2.5-VL) with domain-adapted YOLO panel detection for comprehensive comic character understanding and narrative analysis.
 
-**Project Status**: Academic Research Project for EGC (Exámen General de Conocimientos)
+**Project Status**: Academic Research Project
 **Author**: Aldo Eliacim Alvarez Lemus
-**Advisor**: Dr. Gerardo Eugenio Sierra Martínez
 **Date**: August 2025
 **Institution**: Universidad Nacional Autónoma de México (UNAM)
 
